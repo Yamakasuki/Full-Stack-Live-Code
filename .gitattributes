@@ -1,0 +1,7 @@
+# Binary files: never convert line endings (keeps the PDF, image and spreadsheet intact)
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.xlsx binary
+*.xls  binary
